@@ -38,7 +38,7 @@ Chrome-Erweiterung, die misst, wie viel Zeit man auf Google Maps verbringt, mit 
 
 ## Womit ich arbeite
 
-| | |
+| Bereich | Technik |
 |---|---|
 | **Web** | JavaScript, TypeScript, HTML, CSS, Vue, Tailwind CSS, Three.js, Vite |
 | **Apps** | Swift und SwiftUI für iOS, Electron für den Desktop |
