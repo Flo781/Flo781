@@ -1,6 +1,6 @@
 <img src="bilder/banner.jpg" alt="Flores Hinderschiett: Websites, Apps und kleine Werkzeuge. Daneben Vorschaubilder der Projekte Minori 108 und Blumen Kohlsdorf." width="100%">
 
-Hi, ich bin Flores. Ich programmiere in meiner Freizeit: Websites, die man gern anschaut, und Programme, die ich selbst brauchen kann.
+Hi, ich bin Flores, 21. Ich programmiere in meiner Freizeit: Websites, die man gern anschaut, und Programme, die ich selbst brauchen kann.
 
 ## Projekte
 
@@ -38,4 +38,9 @@ Chrome-Erweiterung, die misst, wie viel Zeit man auf Google Maps verbringt, mit 
 
 ## Womit ich arbeite
 
-JavaScript, HTML und CSS · Three.js · Node.js und Electron · Python
+| | |
+|---|---|
+| **Web** | JavaScript, TypeScript, HTML, CSS, Vue, Tailwind CSS, Three.js, Vite |
+| **Apps** | Swift und SwiftUI für iOS, Electron für den Desktop |
+| **Spiele** | Godot mit GDScript und eigenen Shadern |
+| **Server und Skripte** | Node.js, Express, Python |
